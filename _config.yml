@@ -11,7 +11,7 @@ title                   : Una O'Hare
 name                   : Una O'Hare
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-Mechanical engineering student at Cornell.      : "Mechanical engineering student at Cornell. [What you like working on.]"
+description      : "Mechanical engineering student at Cornell. I enjoy hands on work."
 
 # Theme and Style
 theme: jekyll-theme-minimal
