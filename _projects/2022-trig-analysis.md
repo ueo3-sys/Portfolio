@@ -241,8 +241,6 @@ The compressor needs about **15% more displacement** to maintain the same coolin
 
 Every pressure changes by less than 5%. The two refrigerants have very similar pressure–temperature behavior, which is why R-1234yf can use the same pressure-rated hoses, seals, and heat exchangers.
 
-Every pressure changes by less than 5%. The two refrigerants have very similar pressure–temperature behavior, which is why R-1234yf can use the same pressure-rated hoses, seals, and heat exchangers.
-
 **8. Why the compressor and expansion valve must change.** Keeping the cooling capacity and saturation temperatures the same does not keep the flow rates or work the same.
 
 - **Compressor:** It must move about 15% more vapor volume, so it needs about 15% more displacement or a higher speed, and it draws about 11% more power. Its compression path is also different: the isentropic outlet falls inside the vapor dome ($$x_{2s} = 0.972$$), and the actual discharge is only slightly superheated (≈ 53 °C, just above the 50 °C condensing temperature). This affects compressor design and lubrication.
