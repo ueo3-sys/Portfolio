@@ -516,10 +516,13 @@ th, td {
 }
 
 th {
-  background-color: #f2f2f2;
+  background-color: ##e2ecf8;
   font-weight: 600;
 }
 
 tr:nth-child(even) td {
   background-color: #fafafa;
+}
+th, td {
+  white-space: nowrap;
 }
