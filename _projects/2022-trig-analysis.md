@@ -1,4 +1,5 @@
 ---
+layout: project
 title: Automobile A/C Refrigerant Conversion (R-134a to R-1234yf)
 description: Thermodynamic analysis of converting a car air-conditioning system from R-134a to R-1234yf at the same cooling capacity, and what that change means for the compressor and expansion valve.
 technologies: [Thermodynamics, Vapor-Compression Cycle, Property Tables]
