@@ -238,15 +238,8 @@ The compressor needs about **15% more displacement** to maintain the same coolin
 | Condenser, P₂ (bar abs) | 13.189 | 13.023 | 13.023 − 13.189 = −0.166 | −0.166 / 13.189 = −1.3% |
 | Pressure ratio, P₂/P₁ | 3.64 | 3.49 | 3.49 − 3.64 = −0.15 | −0.15 / 3.64 = −4.1% |
 | Valve pressure drop, P₃ − P₄ (bar) | 13.189 − 3.626 = 9.563 | 13.023 − 3.731 = 9.292 | −0.271 | −0.271 / 9.563 = −2.8% |
-Pressure drop across the expansion valve:
 
-$$
-\begin{aligned}
-\Delta P_{valve,134a} &= 13.189 - 3.626 = 9.563 \text{ bar} \\
-\Delta P_{valve,yf} &= 13.023 - 3.731 = 9.292 \text{ bar} \\
-\%\ \text{change} &= \frac{9.292 - 9.563}{9.563} \times 100 = -2.8\%
-\end{aligned}
-$$
+Every pressure changes by less than 5%. The two refrigerants have very similar pressure–temperature behavior, which is why R-1234yf can use the same pressure-rated hoses, seals, and heat exchangers.
 
 Every pressure changes by less than 5%. The two refrigerants have very similar pressure–temperature behavior, which is why R-1234yf can use the same pressure-rated hoses, seals, and heat exchangers.
 
