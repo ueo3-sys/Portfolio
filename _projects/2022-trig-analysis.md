@@ -232,14 +232,12 @@ The compressor needs about **15% more displacement** to maintain the same coolin
 
 **7. Operating pressures.**
 
-$$
-\begin{aligned}
-\Delta P_1 &= 3.731 - 3.626 = +0.105 \text{ bar} &\quad \tfrac{0.105}{3.626} \times 100 &= +2.9\% \\
-\Delta P_2 &= 13.023 - 13.189 = -0.166 \text{ bar} &\quad \tfrac{-0.166}{13.189} \times 100 &= -1.3\% \\
-\Delta r_p &= 3.49 - 3.64 = -0.15 &\quad \tfrac{-0.15}{3.64} \times 100 &= -4.1\%
-\end{aligned}
-$$
-
+| Pressure | R-134a | R-1234yf | Change | % Change |
+|---|---|---|---|---|
+| Evaporator, P₁ (bar abs) | 3.626 | 3.731 | 3.731 − 3.626 = +0.105 | 0.105 / 3.626 = +2.9% |
+| Condenser, P₂ (bar abs) | 13.189 | 13.023 | 13.023 − 13.189 = −0.166 | −0.166 / 13.189 = −1.3% |
+| Pressure ratio, P₂/P₁ | 3.64 | 3.49 | 3.49 − 3.64 = −0.15 | −0.15 / 3.64 = −4.1% |
+| Valve pressure drop, P₃ − P₄ (bar) | 13.189 − 3.626 = 9.563 | 13.023 − 3.731 = 9.292 | −0.271 | −0.271 / 9.563 = −2.8% |
 Pressure drop across the expansion valve:
 
 $$
