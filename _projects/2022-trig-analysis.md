@@ -245,3 +245,10 @@ Every pressure changes by less than 5%. The two refrigerants have very similar p
 
 - **Compressor:** It must move about 15% more vapor volume, so it needs about 15% more displacement or a higher speed, and it draws about 11% more power. Its compression path is also different: the isentropic outlet falls inside the vapor dome ($$x_{2s} = 0.972$$), and the actual discharge is only slightly superheated (≈ 53 °C, just above the 50 °C condensing temperature). This affects compressor design and lubrication.
 - **Expansion valve:** It must pass 33.7% more mass flow across a slightly smaller pressure drop (9.29 vs. 9.56 bar), so it needs a different flow capacity.
+
+
+## Engineering Discussion
+
+Converting from R-134a to R-1234yf at the same cooling capacity and saturation temperatures barely changes the system pressures (all within about 4%), so pressure-rated hoses, seals, and heat exchangers can largely stay the same. However, R-1234yf absorbs about 25% less heat per kilogram, so it requires about 34% more mass flow and about 15% more compressor displacement. Compressor power rises about 11% and COP falls about 9.5%, which makes the system less efficient. The condenser load increases only slightly (about 2%). The compressor therefore has to be resized for greater displacement, and the expansion valve has to be resized and recalibrated to pass more mass flow across a slightly smaller pressure drop and to match R-1234yf's pressure–temperature behavior.
+
+*Note: This is a simplified thermodynamic comparison. Real automotive systems also involve pressure losses, superheat, subcooling, compressor maps, variable compressor speed, and heat-exchanger approach temperatures. Holding both saturation temperatures fixed isolates the effect of the refrigerant change.*
