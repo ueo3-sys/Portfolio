@@ -35,7 +35,6 @@ Other assumptions: steady state, no pressure losses in the heat exchangers or li
 
 ## R-1234yf Property Data
 
-All R-1234yf values come from the supplied saturated-temperature and superheated-vapor tables. 5 °C and 50 °C are listed directly in the saturated table, so no interpolation was needed for $$P_1$$, $$P_2$$, $$h_1$$, $$s_1$$, $$v_1$$, or $$h_3$$.
 
 | T (°C) | $$P_{sat}$$ (bar) | $$h_f$$ (kJ/kg) | $$h_g$$ (kJ/kg) | $$s_f$$ (kJ/kg·K) | $$s_g$$ (kJ/kg·K) | $$v_g$$ (m³/kg) |
 |---|---|---|---|---|---|---|
@@ -207,8 +206,6 @@ R-134a compressor work per unit mass:
 $$
 h_2 - h_1 = 286.22 - 250.665 = 35.56 \ \tfrac{\text{kJ}}{\text{kg}}
 $$
-
-Absolute discharge enthalpies (286.22 vs. 395.95 kJ/kg) are not compared because the two property tables use different enthalpy reference states; only enthalpy differences are comparable.
 
 ## Part D: Evaluating the Conversion
 
