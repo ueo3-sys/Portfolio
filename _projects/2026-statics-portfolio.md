@@ -187,7 +187,7 @@ $$
 | Elastic modulus $$E$$ | 70 GPa | 200 GPa |
 | Density $$\rho$$ | 2,700 kg/m³ | 7,850 kg/m³ |
 | Allowable stress $$\sigma_y/2$$ | 47.5 MPa | 125 MPa |
-| Source | [ADD SOURCE] | [ADD SOURCE] |
+
 
 I started with **aluminum** for its high strength- and stiffness-to-weight ratios and its natural corrosion resistance, which suits Ithaca's wet winters. Steel was tested in Iteration 4 for comparison. Brass and bronze were ruled out as too dense for their strength, and titanium as too expensive for a municipal footbridge.
 
