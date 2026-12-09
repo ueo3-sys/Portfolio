@@ -465,7 +465,7 @@ PHOTO PLACEHOLDER 7: iteration3-geometry.png
 Put: dimensioned drawing of Iteration 3 (top joints H, I, J, K, L at
 heights 2.0, 2.25, 2.5, 2.25, 2.0 m), joints labeled.
 {% endcomment %}
-![Iteration 3 geometry]({{ "/assets/images/truss/iteration3-geometry.png" | relative_url }})
+![Iteration 3 geometry]({{ "/assets/images/iteration3.jpeg" | relative_url }})
 
 | Member | $$L$$ (m) | Direction $$(\Delta x/L,\ \Delta y/L)$$ |
 |---|---|---|
