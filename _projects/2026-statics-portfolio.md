@@ -64,12 +64,12 @@ The load is shared equally by the two longitudinal trusses, and self-weight must
 ## Initial Sketches and Candidate Geometries
 
 {% comment %}
-PHOTO PLACEHOLDER 1: trusses.jpeg
+
 Put: your hand sketches of the bridge (the 30 kN distributed load on the
 deck, the 2.0 m cross-section) and the truss types you considered
 (Pratt, Howe, Warren).
 {% endcomment %}
-![Initial sketches of the bridge and candidate truss types]({{ "/assets/images/truss/initial-sketches.png" | relative_url }})
+![Initial sketches of the bridge and candidate truss types]({{ "/assets/images/truss/trusses.jpeg" | relative_url }})
 
 I considered three common bridge trusses:
 
@@ -100,7 +100,7 @@ $$
 $$
 
 {% comment %}
-PHOTO PLACEHOLDER 2: tributary-loads.png
+
 Put: a diagram of one truss's bottom chord showing how each 2 m panel
 splits its load half to each end joint (1,250 N at the ends, 2,500 N
 at interior joints).
@@ -202,7 +202,7 @@ PHOTO PLACEHOLDER 3: iteration1-geometry.png
 Put: dimensioned drawing of Iteration 1 with joints labeled A–G (bottom)
 and H–L (top), 6 panels x 2 m, 2.5 m tall.
 {% endcomment %}
-![Iteration 1 geometry with joint labels]({{ "/assets/images/truss/iteration1-geometry.png" | relative_url }})
+![Iteration 1 geometry with joint labels]({{ "/assets/images/truss/iteration1.jpeg" | relative_url }})
 
 ### Geometry
 
