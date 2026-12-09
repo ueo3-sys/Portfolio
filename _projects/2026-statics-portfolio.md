@@ -105,7 +105,7 @@ Put: a diagram of one truss's bottom chord showing how each 2 m panel
 splits its load half to each end joint (1,250 N at the ends, 2,500 N
 at interior joints).
 {% endcomment %}
-![Tributary lengths and joint loads]({{ "/assets/images/truss/tributary-loads.png" | relative_url }})
+![Tributary lengths and joint loads]({{ "/assets/images/truss/tributaryloads.jpeg" | relative_url }})
 
 ### Rigidity check
 
