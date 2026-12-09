@@ -603,7 +603,7 @@ PHOTO PLACEHOLDER 8: iteration-comparison.png  (optional)
 Put: a bar chart of total mass for Iterations 1–4, or side-by-side
 sketches of the four designs.
 {% endcomment %}
-![Comparison of the four iterations]({{ "/assets/images/truss/iteration-comparison.png" | relative_url }})
+![Comparison of the four iterations]({{ "/assets/images/comparison.jpeg" | relative_url }})
 
 **Iteration 3 was selected as the final design.**
 
