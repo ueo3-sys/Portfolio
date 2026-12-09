@@ -251,7 +251,7 @@ PHOTO PLACEHOLDER 5: iteration1-joint-fbds.png
 Put: your hand-drawn joint FBDs for joints A, B, H, C, I, J (all member
 forces drawn away from the joint, plus loads and reactions).
 {% endcomment %}
-![Joint free-body diagrams]({{ "/assets/images/trussfbds.jpeg" | relative_url }})
+![Joint free-body diagrams]({{ "/assets/images/trussfbds.jpg" | relative_url }})
 
 **Joint A**
 
