@@ -231,7 +231,7 @@ Put: whole-truss FBD with supports replaced by A_x, A_y (pin at A) and
 G_y (roller at G), joint loads 1,250 N at A and G and 2,500 N at B–F,
 dimensions and x–y axes.
 {% endcomment %}
-![Free-body diagram of the whole truss]({{ "/assets/images/iteration1-fbd.png" | relative_url }})
+![Free-body diagram of the whole truss]({{ "/assets/images/trussfbds.jpeg" | relative_url }})
 
 $$
 \sum F_x = 0: \quad A_x = 0
