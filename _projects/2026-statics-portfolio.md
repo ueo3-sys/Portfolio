@@ -399,6 +399,8 @@ The expected cost is higher chord forces, since chord force $$\approx M/h$$.
 
 **Geometry:** top joints at $$y = 2.0$$ m. End posts and diagonals: $$L = 2.8284$$ m, $$\theta = 45°$$, $$\sin\theta = \cos\theta = 0.70711$$. Reactions are unchanged: $$A_y = G_y = 7\,500$$ N.
 
+![Iteration 2 geometry with joint labels]({{ "/assets/images/iteration2.jpeg" | relative_url }})
+
 **Method of joints:**
 
 $$
