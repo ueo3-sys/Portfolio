@@ -69,7 +69,7 @@ Put: your hand sketches of the bridge (the 30 kN distributed load on the
 deck, the 2.0 m cross-section) and the truss types you considered
 (Pratt, Howe, Warren).
 {% endcomment %}
-![Initial sketches of the bridge and candidate truss types]({{ "/assets/images/truss/trusses.jpeg" | relative_url }})
+![Initial sketches of the bridge and candidate truss types]({{ "/assets/images/trusses.jpeg" | relative_url }})
 
 I considered three common bridge trusses:
 
@@ -105,7 +105,7 @@ Put: a diagram of one truss's bottom chord showing how each 2 m panel
 splits its load half to each end joint (1,250 N at the ends, 2,500 N
 at interior joints).
 {% endcomment %}
-![Tributary lengths and joint loads]({{ "/assets/images/truss/tributaryloads.jpeg" | relative_url }})
+![Tributary lengths and joint loads]({{ "/assets/images/tributaryloads.jpeg" | relative_url }})
 
 ### Rigidity check
 
@@ -202,7 +202,7 @@ PHOTO PLACEHOLDER 3: iteration1-geometry.png
 Put: dimensioned drawing of Iteration 1 with joints labeled A–G (bottom)
 and H–L (top), 6 panels x 2 m, 2.5 m tall.
 {% endcomment %}
-![Iteration 1 geometry with joint labels]({{ "/assets/images/truss/iteration1.jpeg" | relative_url }})
+![Iteration 1 geometry with joint labels]({{ "/assets/images/iteration1.jpeg" | relative_url }})
 
 ### Geometry
 
@@ -231,7 +231,7 @@ Put: whole-truss FBD with supports replaced by A_x, A_y (pin at A) and
 G_y (roller at G), joint loads 1,250 N at A and G and 2,500 N at B–F,
 dimensions and x–y axes.
 {% endcomment %}
-![Free-body diagram of the whole truss]({{ "/assets/images/truss/iteration1-fbd.png" | relative_url }})
+![Free-body diagram of the whole truss]({{ "/assets/images/iteration1-fbd.png" | relative_url }})
 
 $$
 \sum F_x = 0: \quad A_x = 0
