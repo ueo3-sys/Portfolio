@@ -3,7 +3,7 @@ layout: project
 title: Lightweight Pedestrian Truss Bridge
 description: Design of a minimum-weight aluminum truss for a 12 m pedestrian bridge across an Ithaca gorge (ENGRD 2020, Fall 2026)
 technologies: [Statics, Method of Joints, Unit-Load Method, Euler Buckling, Structural Design]
-image: /assets/images/truss/final-design-drawing.png
+image: /assets/images/finaliteration.jpeg
 imagealt: Dimensioned drawing of the final sloped-top Pratt truss, 12 m span, 2.0 to 2.5 m tall
 featured: true
 ---
@@ -647,7 +647,7 @@ Put: clean dimensioned engineering drawing of the final truss: 6 panels
 x 2 m = 12 m, top joint heights 2.0 / 2.25 / 2.5 / 2.25 / 2.0 m, joints
 labeled, tube size noted for each member group, pin at A, roller at G.
 {% endcomment %}
-![Final design drawing]({{ "/assets/images/truss/final-design-drawing.png" | relative_url }})
+![Final design drawing]({{ "/assets/images/finaliteration.jpeg" | relative_url }})
 
 **Pratt truss with a sloped top chord**: 6 panels × 2 m, top joints at 2.0 / 2.25 / 2.5 / 2.25 / 2.0 m, aluminum round tubes, deck at the bottom chord.
 
