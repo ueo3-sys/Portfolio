@@ -64,7 +64,7 @@ The load is shared equally by the two longitudinal trusses, and self-weight must
 ## Initial Sketches and Candidate Geometries
 
 {% comment %}
-PHOTO PLACEHOLDER 1: initial-sketches.png
+PHOTO PLACEHOLDER 1: trusses.jpeg
 Put: your hand sketches of the bridge (the 30 kN distributed load on the
 deck, the 2.0 m cross-section) and the truss types you considered
 (Pratt, Howe, Warren).
