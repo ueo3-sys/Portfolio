@@ -231,7 +231,7 @@ Put: whole-truss FBD with supports replaced by A_x, A_y (pin at A) and
 G_y (roller at G), joint loads 1,250 N at A and G and 2,500 N at B–F,
 dimensions and x–y axes.
 {% endcomment %}
-![Free-body diagram of the whole truss]({{ "/assets/images/trussfbds.jpeg" | relative_url }})
+![Free-body diagram of the whole truss]({{ "/assets/images/iteration1fbd.jpeg" | relative_url }})
 
 $$
 \sum F_x = 0: \quad A_x = 0
@@ -252,7 +252,7 @@ PHOTO PLACEHOLDER 5: iteration1-joint-fbds.png
 Put: your hand-drawn joint FBDs for joints A, B, H, C, I, J (all member
 forces drawn away from the joint, plus loads and reactions).
 {% endcomment %}
-![Joint free-body diagrams]({{ "/assets/images/truss/iteration1-joint-fbds.png" | relative_url }})
+![Joint free-body diagrams]({{ "/assets/images/trussfbds.jpeg" | relative_url }})
 
 **Joint A**
 
