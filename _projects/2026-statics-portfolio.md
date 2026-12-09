@@ -1,8 +1,8 @@
 ---
 layout: project
 title: Lightweight Pedestrian Truss Bridge
-description: Design of a minimum-weight aluminum truss for a 12 m pedestrian bridge across an Ithaca gorge (ENGRD 2020, Fall 2026)
-technologies: [Statics, Method of Joints, Unit-Load Method, Euler Buckling, Structural Design]
+description: Design of a low weight truss for a 12 m pedestrian bridge across an Ithaca gorge (ENGRD 2020, Fall 2026)
+technologies: [Statics, Method of Joints, Unit Load Method, Buckling, Structural Design]
 image: /assets/images/finaliteration.jpeg
 imagealt: Dimensioned drawing of the final sloped-top Pratt truss, 12 m span, 2.0 to 2.5 m tall
 featured: true
@@ -30,9 +30,9 @@ These comment blocks do not appear on the published page.
 
 ## Executive Summary
 
-The Ithaca community plans a lightweight pedestrian bridge across a narrow gorge. My task was to design the truss: choose a configuration, select the material and member cross-sections, verify a factor of safety of at least 2.0, and minimize total weight.
+The Ithaca community plans to construct a lightweight pedestrian bridge across a narrow gorge. My task was to design the truss by choosing a configuration, selecting the material and member cross sections, verifying a factor of safety of at least 2.0, and minimizing total weight.
 
-I analyzed four design iterations, changing one variable at a time. The final design is a **Pratt truss with a sloped top chord** (2.0 m tall at the ends, 2.5 m at midspan), built from **round aluminum tubes**. Including member self-weight, it has a **minimum factor of safety of 2.02**, a **midspan deflection of 7.8 mm** (limit 25 mm), and a **total mass of 83.3 kg** for both trusses, 10% lighter than my baseline design.
+I analyzed four different design iterations, changing one variable at a time. The final design is a **Pratt truss with a sloped top chord** (2.0 m tall at the ends, 2.5 m at the middle), built from **round aluminum tubes**. Including member self-weight, it has a **minimum factor of safety of 2.02**, a **midspan deflection of 7.8 mm** (limit 25 mm), and a **total mass of 83.3 kg** for both trusses, 10% lighter than my initial design.
 
 ## Design Objectives and Requirements
 
@@ -51,13 +51,13 @@ The load is shared equally by the two longitudinal trusses, and self-weight must
 
 ## Design Assumptions
 
-- **Deck location:** the deck is supported at the bottom chord joints (through truss), the standard arrangement for footbridges, so pedestrian loads act at the bottom chord joints.
+- **Deck location:** the deck is supported at the bottom chord joints, the standard arrangement for footbridges, so pedestrian loads act at the bottom chord joints.
 - **Two identical trusses:** each truss carries half of the load, so only one truss is analyzed. Total mass is twice the mass of one truss.
-- **Idealizations:** pin joints, loads applied only at joints, members carry axial force only, linear-elastic material.
+- **Idealizations:** pin joints, loads applied only at joints, members carry axial force only.
 - **Cross-section:** hollow round tubes. Compression members fail by buckling, which depends on $$I$$, and hollow tubes give the most $$I$$ for the least area.
 - **Wall thickness:** $$t = D/10$$, which reduces sizing to one unknown ($$D$$) and keeps the walls thick enough to resist local denting.
 - **Minimum size:** $$D = 25$$ mm, $$t = 2.5$$ mm, for durability, handling and practical joint connections.
-- **Member grouping:** one tube size per group (top chord, end posts, bottom chord, verticals, diagonals), sized for the worst member in each group, to keep fabrication practical.
+- **Member grouping:** one tube size per group (top chord, end posts, bottom chord, verticals, diagonals), sized for the worst member in each group, to keep construction practical.
 - **Total mass:** includes both trusses. The deck, floor beams and lateral bracing are outside the scope of this design.
 
 ## Initial Sketches and Candidate Geometries
@@ -160,7 +160,7 @@ $$
 
 ### Deflection: unit-load (virtual work) method
 
-To find the vertical deflection at midspan joint D, I solved the truss a second time with all real loads removed and a single imaginary **1 N downward load at D**, giving unit-load member forces $$f$$ (dimensionless, N per N). By virtual work, the external work of the unit load equals the internal work in the members:
+To find the vertical deflection at midspan joint D, I solved the truss a second time with all real loads removed and a single imaginary **1 N downward load at D**, giving unit-load member forces $$f$$ (dimensionless). To find how much the bridge sags in the middle, I imagined a tiny 1 N weight hanging at joint D. When the bridge sags, that weight moves down, and the energy that takes has to equal the energy soaked up by all the members as they stretch or compress. Setting those two equal gives the sag.
 
 $$
 1 \cdot \delta = \sum f\,\Delta L = \sum \frac{F\,f\,L}{A\,E}
@@ -188,7 +188,7 @@ $$
 | Allowable stress $$\sigma_y/2$$ | 47.5 MPa | 125 MPa |
 
 
-I started with **aluminum** for its high strength- and stiffness-to-weight ratios and its natural corrosion resistance, which suits Ithaca's wet winters. Steel was tested in Iteration 4 for comparison. Brass and bronze were ruled out as too dense for their strength, and titanium as too expensive for a municipal footbridge.
+I started with **aluminum** for its high strength and stiffness to weight ratios, and its natural corrosion resistance, which suits Ithaca's  winters. Steel was tested in Iteration 4 for comparison. Brass and bronze were ruled out as too dense for their strength.
 
 ---
 
@@ -452,7 +452,7 @@ $$
 \delta = 9.77\ \text{mm} \ \checkmark, \qquad m_{\text{total}} = 86.6\ \text{kg} \quad (-6.9\%\ \text{vs. Iteration 1})
 $$
 
-**What Iteration 2 showed:** the end posts became lighter (14.25 → 11.68 kg per truss) and so did the verticals (8.59 → 5.57 kg). But the midspan chord forces rose as predicted: the top chord grew from 44 to 47 mm, and the bottom chord became yield-governed at 28 mm. A low height helps at the ends but hurts at midspan, where the bending moment is largest.
+**What Iteration 2 showed:** the end posts became lighter (14.25 → 11.68 kg per truss) and so did the verticals (8.59 → 5.57 kg). But the midspan chord forces rose. The top chord grew from 44 to 47 mm, and the bottom chord became yield-governed at 28 mm. A low height helps at the ends but hurts at midspan, where the bending moment is largest.
 
 ---
 
@@ -585,7 +585,7 @@ $$
 \delta = 3.56\ \text{mm} \ \checkmark, \qquad m_{\text{total}} = 177.8\ \text{kg} \quad (+119\%\ \text{vs. Iteration 3})
 $$
 
-**What Iteration 4 showed:** the compression tubes shrank, but each one still weighs more because steel is denser. Three of the five groups sit at the minimum size, where steel just adds weight. Steel is much stiffer, but stiffness was never the limiting requirement. **Aluminum is the better choice.**
+**What Iteration 4 showed:** the compression tubes shrank, but each one still weighs more because steel is denser. Three of the five groups sit at the minimum size, where steel just adds weight. Steel is much stiffer, but when trying to minimize weight **Aluminum is the better choice.**
 
 ---
 
@@ -672,5 +672,4 @@ labeled, tube size noted for each member group, pin at A, roller at G.
 - **Deflection has spare margin** (7.8 of 25 mm), so stiffness is not a limiting requirement for this design.
 - **Uneven loading.** The middle diagonals ID and KD carry only about 170 N under the symmetric design load. A crowd on one half of the bridge could put them in compression, so a real design should check unbalanced loading.
 - **Assumptions affect the result.** Many members sit at the 25 mm minimum size, and the wall ratio $$t = D/10$$ was assumed. Thinner walls or a different minimum size would change the final mass.
-- **Connections.** Welding heat-treated aluminum alloys weakens them near the weld, so bolted gusset-plate connections are recommended.
 - **Out of scope:** the deck, floor beams, lateral bracing and connections were not designed here.
