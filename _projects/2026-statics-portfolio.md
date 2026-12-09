@@ -160,7 +160,7 @@ $$
 
 ### Deflection: unit-load (virtual work) method
 
-To find the vertical deflection at midspan joint D, I solved the truss a second time with all real loads removed and a single imaginary **1 N downward load at D**, giving unit-load member forces $$f$$ (dimensionless). To find how much the bridge sags in the middle, I imagined a tiny 1 N weight hanging at joint D. When the bridge sags, that weight moves down, and the energy that takes has to equal the energy soaked up by all the members as they stretch or compress. Setting those two equal gives the sag.
+To find how much the bridge sags at midspan, I imagined a tiny 1 N weight hanging at joint D and solved the truss again with only that load. This gives a second set of member forces, $$f$$ (dimensionless). When the real pedestrian load makes the bridge sag, the 1 N weight moves down by the deflection $$\delta$$. The energy from that movement has to equal the energy taken up by all the members as they stretch or compress
 
 $$
 1 \cdot \delta = \sum f\,\Delta L = \sum \frac{F\,f\,L}{A\,E}
