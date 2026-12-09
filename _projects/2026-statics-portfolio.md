@@ -322,7 +322,7 @@ PHOTO PLACEHOLDER 6: unit-load-fbd.png
 Put: whole-truss FBD with all pedestrian loads removed and a single
 1 N downward load at D, reactions A_x, A_y, G_y.
 {% endcomment %}
-![Unit-load free-body diagram]({{ "/assets/images/truss/unit-load-fbd.png" | relative_url }})
+![Unit-load free-body diagram]({{ "/assets/images/unitloadfbd.jpeg" | relative_url }})
 
 Reactions: $$A_x = 0,\ A_y = G_y = 0.5\ \text{N}$$. Using the same joint order:
 
